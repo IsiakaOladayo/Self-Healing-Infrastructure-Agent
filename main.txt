@@ -1,1 +1,1 @@
-
+This is a repository for an ai agent that monitors servers/Servics, apllies fixes automatically and escalates issues if unresolved.
